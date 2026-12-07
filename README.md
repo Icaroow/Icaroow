@@ -13,6 +13,7 @@ A platform that helps freelancers and self-employed workers promote their servic
 
 **TickTruck**
 A system for managing inventory and maintenance of trucks and heavy machinery.
+
 ---
 ### Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%ADcaro-milhomem-a0a043289/)
