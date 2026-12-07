@@ -3,7 +3,7 @@
 
 ### Tech Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=elixir,postgres,aws,docker, debian, opensuse" alt="Elixir, PostgreSQL, AWS, Docker" />
+  <img src="https://skillicons.dev/icons?i=elixir,postgres,aws,docker,debian,linux" alt="Elixir, PostgreSQL, AWS, Docker, Debian, Linux" />
 </p>
 
 ---
