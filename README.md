@@ -1,5 +1,4 @@
 <h3>Open to work: Back-end Developer (Elixir) · Remote or on-site in São Paulo, Brazil</h3>
----
 
 ### Tech Stack
 <p align="left">
