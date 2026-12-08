@@ -3,7 +3,7 @@
 
 ### Tech Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=elixir,postgres,aws,docker,debian,linux, dart, flutter" alt="Elixir, PostgreSQL, AWS, Docker, Debian, Linux, Dart, Flutter" />
+ <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,js,dart,flutter,debian,linux" alt="SQL, SQLite, JavaScript, Dart, Flutter, Debian, Linux" />
 </p>
 
 ---
